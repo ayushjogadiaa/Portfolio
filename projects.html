@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>Projects — Ayush Jogadia</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body class="page">
+    <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+    <header class="topbar">
+      <nav class="nav">
+        <a class="brand" href="index.html" aria-label="Home">
+          <span class="brand__dot" aria-hidden="true"></span>
+          <span class="brand__text">Ayush Jogadia</span>
+        </a>
+
+        <button
+          class="nav__toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-controls="mobile-drawer"
+          aria-expanded="false"
+          data-drawer-toggle
+        >
+          <span class="nav__toggle-lines" aria-hidden="true"></span>
+        </button>
+
+        <div class="nav__links" role="navigation" aria-label="Primary">
+          <a class="nav__link" href="index.html">Home</a>
+          <a class="nav__link is-active" href="projects.html">Projects</a>
+          <a class="nav__link" href="skills.html">Skills</a>
+          <a class="nav__link" href="achievements.html">Achievements</a>
+        </div>
+      </nav>
+    </header>
+
+    <div class="drawer" id="mobile-drawer" aria-hidden="true">
+      <button class="drawer__overlay" type="button" aria-label="Close menu" data-drawer-close></button>
+      <aside class="drawer__panel glass" role="dialog" aria-label="Menu">
+        <div class="drawer__header">
+          <span class="drawer__title">Menu</span>
+          <button class="drawer__close" type="button" aria-label="Close menu" data-drawer-close>
+            <span aria-hidden="true">×</span>
+          </button>
+        </div>
+        <div class="drawer__links" role="navigation" aria-label="Mobile">
+          <a class="drawer__link nav__link" href="index.html">Home</a>
+          <a class="drawer__link nav__link is-active" href="projects.html">Projects</a>
+          <a class="drawer__link nav__link" href="skills.html">Skills</a>
+          <a class="drawer__link nav__link" href="achievements.html">Achievements</a>
+        </div>
+      </aside>
+    </div>
+
+    <main class="main">
+      <section class="page-head">
+        <h1 class="page-title">Projects</h1>
+        <p class="muted">Selected work — clean, useful, and built for impact.</p>
+      </section>
+
+      <section class="grid">
+        <article class="project glass">
+          <div class="project__meta">
+            <h2 class="project__title">PlainLaw AI</h2>
+            <p class="project__desc">
+              An AI assistant that turns dense legal text into clear, plain-language explanations — with
+              summaries, key obligations, and risk highlights for faster understanding.
+            </p>
+          </div>
+
+          <div class="project__actions">
+            <a class="btn btn--primary" href="https://resolute-unhappily-backlight.ngrok-free.dev/" target="_blank" rel="noreferrer">View Project</a>
+            <a class="btn btn--ghost" href="skills.html">See Skills</a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span class="muted">© <span id="year"></span> Ayush Jogadia</span>
+    </footer>
+  </body>
+</html>
