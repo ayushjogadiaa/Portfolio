@@ -552,6 +552,59 @@ body {
   font-size: 0.95rem;
 }
 
+/* Documents */
+.documents-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+}
+.document {
+  padding: clamp(18px, 3vw, 28px);
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 16px;
+  align-items: start;
+}
+.document__preview {
+  display: block;
+  overflow: hidden;
+  aspect-ratio: 3 / 4;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  text-decoration: none;
+}
+.document__preview img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: contain;
+  object-position: top center;
+  transition: transform 220ms ease;
+}
+.document__preview:hover img {
+  transform: scale(1.03);
+}
+.document__body {
+  min-width: 0;
+}
+.document__title {
+  margin: 0 0 8px;
+  font-size: 1.18rem;
+  letter-spacing: -0.02em;
+}
+.document__desc {
+  margin: 0;
+  color: rgba(233, 238, 248, 0.74);
+  line-height: 1.55;
+}
+.document__actions {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  align-self: end;
+}
+
 /* Responsive tweaks */
 @media (min-width: 720px) {
   .hero {
@@ -574,6 +627,9 @@ body {
   .project {
     grid-template-columns: 1.3fr 0.7fr;
     align-items: center;
+  }
+  .documents-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .cards {
     gap: 16px;
